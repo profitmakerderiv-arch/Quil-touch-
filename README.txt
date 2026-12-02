@@ -1,7 +1,4 @@
-QUIL TOUCH — GITHUB PAGES UPDATE
-Upload this index.html to your existing GitHub repository and replace the old index.html.
-Keep the file in the repository root (same level as README.md).
-The appointment form redirects to WhatsApp with the customer details prefilled.
-The reviews section contains only review names/details visible in the supplied reference video.
-The video states 17 positive reviews and 2 improvement feedbacks; only 8 positive review cards were legible enough to reproduce. The exact two negative comments were not readable, so they are not fabricated.
-After upload, commit to main. GitHub Pages should automatically redeploy.
+QUIL TOUCH WEBSITE UPDATE
+Upload/replace index.html in the repository root and upload the assets folder too.
+The customer review form collects name, town, service, star rating, and feedback, then opens WhatsApp to send it to +91 96779 29200.
+GitHub Pages is static hosting: it does not store reviews automatically. Reviews arrive in WhatsApp and should be approved before being added to the public review section.
